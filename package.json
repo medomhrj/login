@@ -1,0 +1,12 @@
+{
+  "name": "calorie-server",
+  "version": "1.0.0",
+  "description": "Local Node.js proxy for estimating meal calories with Google Gemini",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
